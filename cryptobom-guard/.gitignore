@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# never commit key material
+*.pem
+*.key
+*.p12
+*.pfx
+# generated output
+outputs/*
+!outputs/.gitkeep
